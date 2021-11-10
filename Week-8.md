@@ -1,24 +1,24 @@
-##Meeting report
+## Meeting report
 
-#Iteration 1
+# Iteration 1
 
 [Persona template](https://github.com/Usodaa/U/blob/main/Persona%20template.html)
 
 [Skateholder register](https://github.com/Usodaa/U/blob/main/Stakeholder%20register%20sample.docx)
 
-#Iteration 2
+# Iteration 2
 
 [Gantt chart](https://github.com/Usodaa/U/blob/main/Agile%20Gantt%20chart.pdf)
 
 [Resource requirement](https://github.com/Usodaa/U/blob/main/resource_needs.docx)
 
-#Iteration 3
+# Iteration 3
 
 [User Acceptance Tests](https://github.com/Usodaa/U/blob/main/User%20Acceptance%20Test.png)
 
 [Risk register](https://github.com/Usodaa/U/blob/main/Risk%20register.pdf)
 
-#Persona template
+# Persona template
 
 [personas template](https://github.com/Usodaa/U/blob/main/PERSONA%20TEMPLATE.docx)
 
