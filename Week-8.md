@@ -18,6 +18,11 @@
 
 [Risk register](https://github.com/Usodaa/U/blob/main/Risk%20register.pdf)
 
+#Persona template
+
+[personas template](https://github.com/Usodaa/U/blob/main/PERSONA%20TEMPLATE.docx)
+
+
 
 
 
