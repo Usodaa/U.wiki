@@ -14,7 +14,7 @@
 
 #Iteration 3
 
-[User Acceptance Tests](https://github.com/Usodaa/Folder.wiki.git)
+[User Acceptance Tests](https://github.com/Usodaa/U/blob/main/User%20Acceptance%20Test.png)
 
 [Risk register](https://github.com/Usodaa/U/blob/main/Risk%20register.pdf)
 
