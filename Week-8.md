@@ -8,3 +8,6 @@
 
 #Iteration 2
 
+[Gantt chart](https://github.com/Usodaa/U/blob/main/Agile%20Gantt%20chart.pdf)
+[]
+
