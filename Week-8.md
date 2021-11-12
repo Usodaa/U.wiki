@@ -1,7 +1,7 @@
 ## Meeting report
   [Meeting Report 1](https://github.com/Usodaa/U/blob/main/Group%20Meeting%20Report%20interation%201.docx)
 
-  [Meeting Report 2](https://github.com/Usodaa/U/blob/main/report%202.docx)
+  [Meeting Report 2](https://github.com/Usodaa/U/blob/main/Meeting%20report%20interation%202.docx)
 
 
 # Iteration 1
